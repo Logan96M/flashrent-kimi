@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlashRent | Rent Kimi K3.2 Flash Usage</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0f;--card:#12121a;--border:#2a2a35;--accent:#ff6b35;--accent2:#ffb347;--text:#e8e8f0;--muted:#8888a0;--success:#22c55e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+header{padding:20px 0;border-bottom:1px solid var(--border);position:sticky;top:0;background:rgba(10,10,15,.9);backdrop-filter:blur(12px);z-index:100}
+nav{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:1.5rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nav-links{display:flex;gap:24px}.nav-links a{color:var(--muted);text-decoration:none;font-weight:500}
+.btn{background:linear-gradient(135deg,var(--accent),#ff8c42);color:#fff;border:none;padding:12px 24px;border-radius:8px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{transform:translateY(-2px)}
+.hero{padding:80px 0 60px;text-align:center}
+.badge{display:inline-block;background:rgba(255,107,53,.15);color:var(--accent);padding:6px 14px;border-radius:20px;font-size:.85rem;font-weight:600;margin-bottom:20px;border:1px solid rgba(255,107,53,.3)}
+h1{font-size:3.5rem;font-weight:800;line-height:1.1;margin-bottom:20px}
+.gradient{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.subtitle{font-size:1.25rem;color:var(--muted);max-width:700px;margin:0 auto 32px}
+.hero-btns{display:flex;gap:16px;justify-content:center;margin-bottom:40px}
+.stats{display:flex;gap:40px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+.stat-num{font-size:2rem;font-weight:800;color:var(--accent)}
+.stat-label{color:var(--muted);font-size:.9rem}
+section{padding:80px 0}h2{font-size:2.5rem;text-align:center;margin-bottom:12px}
+.section-sub{text-align:center;color:var(--muted);margin-bottom:48px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.feature-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px}
+.feature-icon{font-size:2rem;margin-bottom:16px}.feature-card h3{margin-bottom:8px}
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;max-width:1000px;margin:0 auto}
+.price-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:32px;text-align:center;position:relative}
+.price-card.featured{border-color:var(--accent)}
+.price{font-size:3rem;font-weight:800;margin:16px 0}.price span{font-size:1rem;color:var(--muted)}
+.price-card ul{list-style:none;text-align:left;margin:24px 0}.price-card li{padding:8px 0;color:var(--muted);border-bottom:1px solid var(--border)}
+.price-card li::before{content:"\2713 ";color:var(--success)}
+.chat-demo{background:var(--card);border:1px solid var(--border);border-radius:16px;max-width:700px;margin:0 auto;overflow:hidden}
+.chat-header{padding:16px 20px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px}
+.chat-dot{width:10px;height:10px;border-radius:50%;background:var(--success)}
+.chat-messages{height:320px;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:16px}
+.message{max-width:80%;padding:12px 16px;border-radius:12px}.message.user{align-self:flex-end;background:var(--accent);color:#fff}.message.ai{align-self:flex-start;background:#1a1a24;border:1px solid var(--border)}
+.chat-input{display:flex;border-top:1px solid var(--border)}.chat-input input{flex:1;background:transparent;border:none;padding:16px 20px;color:var(--text);outline:none}
+footer{border-top:1px solid var(--border);padding:40px 0;text-align:center;color:var(--muted)}
+@media(max-width:768px){h1{font-size:2.5rem}.nav-links{display:none}}
+</style>
+</head>
+<body>
+<header><div class="container"><nav><div class="logo">\u26a1 FlashRent</div><div class="nav-links"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#demo">Try Demo</a></div><a href="#pricing" class="btn">Rent Now</a></nav></div></header>
+<section class="hero"><div class="container"><div class="badge">\ud83d\ude80 Powered by Kimi K3.2 Flash</div><h1>Rent <span class="gradient">Kimi K3.2 Flash</span><br>Usage On Demand</h1><p class="subtitle">Access Moonshot AI's newest fast, low-cost model with 1M context and native image/video support.</p><div class="hero-btns"><a href="#demo" class="btn">Try Free Demo</a><a href="#pricing" class="btn" style="background:transparent;border:1px solid var(--border);color:var(--text)">View Plans</a></div><div class="stats"><div class="stat"><div class="stat-num">1M</div><div class="stat-label">Context Window</div></div><div class="stat"><div class="stat-num">$0.30</div><div class="stat-label">Per 1M Input</div></div><div class="stat"><div class="stat-num">$1.20</div><div class="stat-label">Per 1M Output</div></div></div></div></section>
+<section id="features"><div class="container"><h2>Why Rent Kimi K3.2 Flash?</h2><p class="section-sub">The latest Flash model from Moonshot AI</p><div class="features"><div class="feature-card"><div class="feature-icon">\u26a1</div><h3>Blazing Fast</h3><p>Optimized for low latency and high throughput.</p></div><div class="feature-card"><div class="feature-icon">\ud83d\udcda</div><h3>1M Token Context</h3><p>Process entire codebases or long documents in one request.</p></div><div class="feature-card"><div class="feature-icon">\ud83d\uddbc\ufe0f</div><h3>Native Multimodal</h3><p>Understands images and video natively.</p></div><div class="feature-card"><div class="feature-icon">\ud83d\udcb0</div><h3>Ultra Low Cost</h3><p>$0.30/M input and $1.20/M output. Cached input $0.006/M.</p></div></div></div></section>
+<section id="pricing" style="background:#0d0d14"><div class="container"><h2>Simple Credit Pricing</h2><p class="section-sub">Pay as you go. Credits never expire.</p><div class="pricing"><div class="price-card"><h3>Starter</h3><div class="price">$9<span>/pack</span></div><ul><li>20M input tokens</li><li>5M output tokens</li><li>Basic chat access</li></ul><button class="btn" style="width:100%" onclick="startCheckout('starter')">Get Starter</button></div><div class="price-card featured"><h3>Pro</h3><div class="price">$29<span>/pack</span></div><ul><li>80M input tokens</li><li>20M output tokens</li><li>Priority routing</li><li>API key access</li></ul><button class="btn" style="width:100%" onclick="startCheckout('pro')">Get Pro</button></div><div class="price-card"><h3>Team</h3><div class="price">$99<span>/pack</span></div><ul><li>300M input tokens</li><li>75M output tokens</li><li>Shared workspace</li></ul><button class="btn" style="width:100%" onclick="startCheckout('team')">Get Team</button></div></div></div></section>
+<section id="demo"><div class="container"><h2>Try the Demo</h2><p class="section-sub">Simulated chat with Kimi K3.2 Flash</p><div class="chat-demo"><div class="chat-header"><div class="chat-dot"></div><span>Kimi K3.2 Flash \u2022 Demo Mode</span></div><div class="chat-messages" id="messages"><div class="message ai">Hello! This is a demo of Kimi K3.2 Flash. Ask me anything.</div></div><div class="chat-input"><input type="text" id="userInput" placeholder="Ask about Kimi K3.2 Flash..." onkeypress="if(event.key==='Enter')sendMessage()"><button class="btn" onclick="sendMessage()">Send</button></div></div></div></section>
+<footer><div class="container"><p>\u00a9 2026 FlashRent. Unofficial demo.</p></div></footer>
+<script>
+const responses=["Kimi K3.2 Flash has a 1M context window and native image/video support.","API pricing: $0.30/M input, $1.20/M output.","Pro pack gives 80M input + 20M output for $29."];
+function sendMessage(){const i=document.getElementById('userInput');const t=i.value.trim();if(!t)return;const m=document.getElementById('messages');const u=document.createElement('div');u.className='message user';u.textContent=t;m.appendChild(u);i.value='';m.scrollTop=m.scrollHeight;setTimeout(()=>{const a=document.createElement('div');a.className='message ai';a.textContent=responses[Math.floor(Math.random()*responses.length)];m.appendChild(a);m.scrollTop=m.scrollHeight;},800);}
+async function startCheckout(plan){const btn=event.target;const orig=btn.textContent;btn.textContent='Redirecting\u2026';btn.disabled=true;try{const res=await fetch('/create-checkout-session',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({plan})});const data=await res.json();if(data.url)window.location.href=data.url;else{alert(data.error||'Error');btn.textContent=orig;btn.disabled=false;}}catch(e){alert('Backend not running?');btn.textContent=orig;btn.disabled=false;}}
+</script>
+</body>
+</html>
